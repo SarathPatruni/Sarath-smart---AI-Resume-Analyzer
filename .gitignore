@@ -1,0 +1,40 @@
+# --- Security (Never Upload These) ---
+.env
+key.env
+*.pem
+secrets.py
+
+# --- Python Backend Junk ---
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+.pytest_cache/
+
+# --- Database (Local Storage) ---
+# Idi local database folder, idi chala peddaga untundi.
+chroma_db/
+chroma_data/
+instance/
+
+# --- Frontend (Node.js/React) ---
+# Idi asalu upload cheyakudadu (200MB+ untundi)
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.DS_Store
+node_modules/
+dist/
+
+# --- OS System Files ---
+.DS_Store
+Thumbs.db
+
+# --- IDE Settings ---
+.vscode/
+.idea/
+
+# -- Virtual Environment ---
+air/
+venv/
