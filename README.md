@@ -49,5 +49,5 @@ Follow these steps to run the project locally.
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/your-username/ai-resume-analyzer.git](https://github.com/your-username/ai-resume-analyzer.git)
+git clone [(https://github.com/SarathPatruni/Sarath-smart---AI-Resume-Analyzer.git)]
 cd ai-resume-analyzer
